@@ -3,7 +3,7 @@
 因为配置表侧定制化需求较多，因此生成时候的数据直接放在配置表里面会很占位置，因此生成时候配置单独用json存储，该工具就是用于对json进行快速操作
 
 > 配套生成工具：
-> [ConfGenTool（Gitee）](https://gitee.com/zxjun2002/conf-gen-tool)
+> [ConfGenTool](https://gitee.com/zxjun2002/conf-gen-tool](https://github.com/zxjun2002/ConfGenTool)
 
 ---
 
